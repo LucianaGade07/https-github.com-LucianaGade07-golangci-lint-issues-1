@@ -1,0 +1,1 @@
+# https-github.com-LucianaGade07-golangci-lint-issues-1
